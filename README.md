@@ -1,0 +1,1 @@
+# Berinchi-loyiham
